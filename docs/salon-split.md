@@ -18,3 +18,7 @@ from the repo, so the salon site can be built from it.
 
 ## Salon assets still in the repo
 `assets/images/salon-logo.png`, `hair-salon-*.png`, `IMG_14xx.JPG`, `price-list-salon.pdf`.
+
+# Spanish page
+`es/index.html` is generated. After editing `index.html`, update `tools/es.json` if you added
+text with a `data-i18n` key, then run `python3 tools/build_es.py` and commit both files.

@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /site/
+Disallow: /docs/
+Disallow: /tools/
+
+Sitemap: https://allstardominicanbarbershop.com/sitemap.xml
